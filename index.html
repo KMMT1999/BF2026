@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Happy Anniversary message for my love.">
+  <title>Happy Anniversary, My Love</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes heartbeat {
+      0%,100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+
+    @keyframes popUp {
+      from { opacity: 0; transform: scale(0.5); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    body {
+      background: linear-gradient(135deg, #f0f8ff, #ffe4e1);
+      font-family: 'Georgia', serif;
+      color: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 1rem;
+    }
+
+    .container {
+      max-width: 900px;
+      text-align: center;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 1.2rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      animation: fadeIn 1.2s ease;
+    }
+
+    h1 {
+      color: #ff4500;
+      margin-bottom: 1.2rem;
+      animation: heartbeat 2s infinite;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.8;
+      margin: 0.75rem 0;
+    }
+
+    .image-container img {
+      max-width: 100%;
+      border-radius: 0.8rem;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      margin: 1rem 0;
+    }
+
+    .signature {
+      margin-top: 1.5rem;
+      font-style: italic;
+    }
+
+    /* ===== SURPRISE ===== */
+    .surprise-btn {
+      margin-top: 1.2rem;
+      padding: 10px 22px;
+      border: none;
+      border-radius: 30px;
+      background: #ff4500;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .surprise-btn:hover {
+      transform: scale(1.05);
+      background: #ff1e00;
+    }
+
+    .surprise {
+      display: none;
+      margin-top: 1rem;
+      font-size: 1.2rem;
+      color: #ff4500;
+      animation: popUp 0.6s ease;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (min-width: 768px) {
+      h1 { font-size: 3rem; }
+      p { font-size: 1.15rem; }
+    }
+
+    @media (min-width: 992px) {
+      h1 { font-size: 3.5rem; }
+      p { font-size: 1.25rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 🎵 BACKGROUND MUSIC -->
+  <audio autoplay loop>
+    <source src="love.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <h1>Happy Anniversary, My Love ❤️</h1>
+
+    <div class="image-container">
+      <img src="couple.JPG" alt="A special memory">
+    </div>
+
+    <p>Dear <strong>Chit Tone Gyi Nay Lynn Htet</strong>,</p>
+
+    <p>
+      Happy anniversary to the love of my life! I can't believe how quickly time has flown by since we first met.
+      Every moment with you has been a treasure.
+    </p>
+
+    <p>
+      Through laughter and challenges, you have been my strength, my happiness, and my home.
+      I look forward to many more anniversaries with you.
+    </p>
+
+    <p>
+      Thank you for loving me so deeply and unconditionally.
+      I love you more than words can express.
+    </p>
+
+    <!-- 💌 SURPRISE -->
+    <button class="surprise-btn" onclick="showSurprise()">Click for a Surprise 💖</button>
+
+    <div class="surprise" id="surprise">
+      I choose you. Today. Tomorrow. Always. 🌸💞
+    </div>
+
+    <p class="signature">
+      Forever Yours,<br>
+      Khaing Myo Myat Tun<br><br>
+      <img src="love.gif" width="100" alt="love gif">
+    </p>
+  </div>
+
+  <script>
+    function showSurprise() {
+      document.getElementById("surprise").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
